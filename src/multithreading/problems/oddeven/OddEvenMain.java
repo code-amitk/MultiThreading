@@ -1,4 +1,4 @@
-package multithreading.problems;
+package multithreading.problems.oddeven;
 
 public class OddEvenMain {
 

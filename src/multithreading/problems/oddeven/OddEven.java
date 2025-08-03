@@ -1,4 +1,4 @@
-package multithreading.problems;
+package multithreading.problems.oddeven;
 
 import java.util.logging.Level;
 import java.util.logging.Logger;
